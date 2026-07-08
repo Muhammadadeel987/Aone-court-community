@@ -1,0 +1,88 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+@import 'swiper/css/pagination';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Swiper customization */
+.swiper-button-next, .swiper-button-prev {
+  display : none !important;
+}
+.swiper-pagination-bullet-active {
+  background: #C9A84C;
+}
+
+.swiper-button-next::after, .swiper-button-prev::after {
+  font-size: 18px;
+}
+
+@media (max-width: 1023px) {
+  .swiper-button-next,
+  .swiper-button-prev {
+    display: none !important;
+  }
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Oswald', sans-serif;
+}
+
+body {
+  color: #0A0A0A;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Oswald', sans-serif;
+}
+
+span, div, li, a, label, small {
+  font-family: 'Oswald', sans-serif;
+}
+p{
+  font-family: 'Montserrat', sans-serif;
+}
+
+header, nav, .navbar, .nav-link, button, .btn, [class*="btn"] {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.gradient-gold {
+  background: linear-gradient(90deg, rgba(201,168,76,1) 0%, rgba(232,213,163,1) 100%);
+}
+input{
+  font-family: 'Montserrat', sans-serif !IMPORTANT;
+}
+label{
+  font-family: 'Montserrat', sans-serif !IMPORTANT;
+}
+textarea{
+  font-family:'Montserrat', sans-serif !IMPORTANT;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: float 2.8s ease-in-out infinite;
+}
+
+.delay-200 {
+  animation-delay: 0.2s;
+}
+
+.delay-500 {
+  animation-delay: 0.5s;
+}
